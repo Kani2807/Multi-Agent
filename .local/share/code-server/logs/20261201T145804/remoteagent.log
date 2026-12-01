@@ -1,0 +1,12 @@
+2026-12-01 14:58:04.213 [info] 
+
+
+
+
+2026-12-01 14:58:04.213 [info] Extension host agent started.
+2026-12-01 14:58:11.128 [info] [172.16.9.193][00441511][ManagementConnection] New connection established.
+2026-12-01 14:58:14.268 [info] [172.16.9.193][4514a019][ExtensionHostConnection] New connection established.
+2026-12-01 14:58:14.280 [info] [172.16.9.193][4514a019][ExtensionHostConnection] <72> Launched Extension Host Process.
+2026-12-01 15:36:44.018 [info] [172.16.9.193][830ec9da][ManagementConnection] New connection established.
+2026-12-01 15:36:47.074 [info] [172.16.9.193][c117a689][ExtensionHostConnection] New connection established.
+2026-12-01 15:36:47.087 [info] [172.16.9.193][c117a689][ExtensionHostConnection] <956> Launched Extension Host Process.
