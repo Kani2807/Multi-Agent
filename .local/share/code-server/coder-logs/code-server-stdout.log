@@ -42,3 +42,23 @@
 [15:36:44] [172.16.9.193][830ec9da][ManagementConnection] New connection established.
 [15:36:47] [172.16.9.193][c117a689][ExtensionHostConnection] New connection established.
 [15:36:47] [172.16.9.193][c117a689][ExtensionHostConnection] <956> Launched Extension Host Process.
+[16:20:56] [172.16.9.193][00441511][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+[16:20:56] [172.16.9.193][830ec9da][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+[2026-12-02T02:30:03.256Z] info  code-server 4.103.2 54b33a75e0b4593b77f9a217323c4b27a42f4073
+[2026-12-02T02:30:03.259Z] info  Using user-data-dir /voc/work/.local/share/code-server
+[2026-12-02T02:30:03.302Z] info  Using config file /voc/work/.config/code-server/config.yaml
+[2026-12-02T02:30:03.302Z] info  HTTP server listening on http://0.0.0.0:8081/
+[2026-12-02T02:30:03.302Z] info    - Authentication is disabled
+[2026-12-02T02:30:03.302Z] info    - Not serving HTTPS
+[2026-12-02T02:30:03.302Z] info  Session server listening on /voc/work/.local/share/code-server/code-server-ipc.sock
+[02:30:04] 
+
+
+
+
+[02:30:04] Extension host agent started.
+[02:30:11] [172.16.2.129][9e51bf75][ManagementConnection] New connection established.
+[02:30:15] [172.16.2.129][baac6bd4][ExtensionHostConnection] New connection established.
+[02:30:15] [172.16.2.129][baac6bd4][ExtensionHostConnection] <72> Launched Extension Host Process.
+[02:57:44] [172.16.2.129][9e51bf75][ManagementConnection] The client has reconnected.
+[02:57:45] [172.16.2.129][baac6bd4][ExtensionHostConnection] The client has reconnected.
